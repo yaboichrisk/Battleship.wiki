@@ -3,7 +3,7 @@
 
 
 ***
-Title of game: Battleship
+Title of Game: Battleship
 
 ## Collaborators
 * Christopher Khenkitisak 102145767
