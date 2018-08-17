@@ -18,4 +18,5 @@
 - Ship Sunk Sound (plays when a ship is sunk *16-bit airhorn*)
 - Victory Sound
 - Defeat Sound
-- 
+- Menu BGM (Plays while on the Main Menu)
+- Game BGM (Plays while the game is being played) 
