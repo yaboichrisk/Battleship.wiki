@@ -1,9 +1,9 @@
-BUGS
+## BUGS
 Placement Orientation - Cannot switch back to Vertical Placement once switched over to Horizontal Placement.
-Boat Placement - Boats are being placed 3 squares below the mouse. They should be placed where the mouse currently is.
+Placement - Boats are being placed 3 squares below the mouse. They should be placed where the mouse currently is.
 
-Missing Documents
+## Missing Documents
 Siren.wav from sound files
 
-To Do
+## To Do
 Hard AI - AIHardPlayer.cs line 222 check over if the code is correct.
